@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro Veículo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER RESPONSIVO -->
+<header class="container-fluid bg-primary text-white py-3">
+  <div class="row align-items-center">
+
+    <!-- Título -->
+    <div class="col-12 col-md-6 text-center text-md-start">
+      <h4 class="mb-0">PORTARIA ATIBAIA RESIDENCE - Entrada</h4>
+    </div>
+
+    <!-- Botões -->
+    <div class="col-12 col-md-6 text-center text-md-end mt-2 mt-md-0">
+      
+      <!-- Botão Sheets -->
+      <a href="https://docs.google.com/spreadsheets/d/SEU_ID_AQUI"
+         target="_blank"
+         class="btn btn-light me-2 mb-2 mb-md-0">
+        Google Sheets
+      </a>
+
+      <!-- Botão Saída -->
+      <a href="saida.html" class="btn btn-light me-2 mb-2 mb-md-0">
+        Saída
+      </a>
+
+    </div>
+
+  </div>
+</header>
+
+<!-- FORMULÁRIO -->
+<div class="container mt-5">
+  <form id="formCadastro">
+
+    <div class="mb-3">
+      <label class="form-label">Tipo de Identificação</label>
+      <select id="tipoCadastro" class="form-select" required>
+        <option value="" disabled selected>Selecione</option>
+        <option value="numero">Número Reserva</option>
+        <option value="nome">Nome Completo</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Número Reserva</label>
+      <input type="text" id="numReserva" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Nome Reserva</label>
+      <input type="text" id="nomeReserva" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Placa Veículo</label>
+      <input type="text" id="placaVeiculo" class="form-control"
+             style="text-transform:uppercase">
+    </div>
+
+    <!-- BOTÕES RESPONSIVOS -->
+    <div class="row">
+      <div class="col-12 col-md-6 mb-2">
+        <button type="button" id="btnBuscar" class="btn btn-secondary w-100">
+          Buscar
+        </button>
+      </div>
+      <div class="col-12 col-md-6">
+        <button type="submit" class="btn btn-primary w-100">
+          Cadastrar
+        </button>
+      </div>
+    </div>
+
+  </form>
+</div>
+
+<script src="entrada.js"></script>
+</body>
+</html>

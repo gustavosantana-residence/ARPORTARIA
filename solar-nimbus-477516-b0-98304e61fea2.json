@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "solar-nimbus-477516-b0",
+  "private_key_id": "98304e61fea26a2f672177a75c203fa3785982ab",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC16tckDYUjeFeu\nTEd3K2LTmpZsn3Wh0T1UGQZvSrlldD8Lotm5oFIXYTq5Nkd0JVRKKJbpEqDd94xM\n7dfEcvqrYBawTIlQ44BVuCMcic5BD3BVRNEiUZo04NJsqxxiieUsonXU8XN84S7X\n/ytwSijurQ0nC0YFRkXeOxcxseFfNl3vAkRfIk3U9lGK3vCMfNJ3XFwJeK2Ff0ui\nwI6RjrtXrmx9yvRISmNSLM43FG5nV6ElWXqmV0uUzBlSNnyNrMlkaN+if3o5OJcP\nGfFLbro14ZPgTQISMF9kYkto/SzK6Iw9XZ3yCvzsA5hmUPVH2MH9KYVXTZ35qKbO\njy03SWw1AgMBAAECggEAHC04ec+USGxVMbHZPIveSJsq4xPcbZ4R6zWIacgqU3IA\nFTEkmwafdcVBX2WZB1Qu1uEBkC5/9ya8DEBR9A4WZbaXh7gFvsnLW2Y5c1akOS8x\n0tXlX0pCDHWpcgZwz5G/NZIg68TNgqatkZa8J4N9DTba5ioYrtbLGe2PcqA0Iaxv\nzgRBNgXEyo69clak167aMEDIRubziABX4+SfbsDTrM9PrP8ez+SHyKsIPMBnJAXC\nUUHimcUoDOhvBSi72ok6j/obA5cks6l8PmbZwGoIN9SGS819qsS8DKPRRwhS7f8m\ny6De9wb7UBXI0pshG52yQraJNyRcaHZWoCfHpurJ4wKBgQD2Gxp0HjVyluv6ltJi\ndqqSxWgyCPFFFAl3JV/yYbmh0TJxNJ4+s8jNAH/tuR/W5KhYpg1OIzzdWBwT8Xri\ndpzgJBl7FR3LgfQRnxni4Y3AQxEOWQZQASO6INB8WkOH7Bok9oAxIQVIuI4E/+t3\nVB4up1P8GRoL+7MUnzOQpz7oPwKBgQC9Ox2BJkf9/a3eH8xvDo/AjVKx3jdTJpC/\nDSQzcLqA1G0DnPe8c73S7v3OCFLOfKWqe8DX5XyhwlOgaKmE5hihZCOE8SEp0mdH\nyoCp/JUe8NMQyo4IwKBmMnP4zuM5RFrrcQYSj/LaIkHOdFcDxyU+tYBc5wUBVjrl\nw06NfBouiwKBgQCbopY/Gp+IQOMozNptREgom0iCY99YZQx7WZpsqNqA98/jgXgV\nhRKWehts1abJ+j5wGUrOwEAMZl0TS6H/ty0MHigzCy6VdTBJOIlhTmybSo5tuWTh\nkWbrnTbbfSW5vljmSTDWYOB7laLSjJl3FC4mKNFW2vT64QjmIKu2bd29dwKBgCS6\nRI+8jlyN0CE8qsEjYmNNCq/bIYHSCmYKduxFBO3cTQxWev7ot/8ow7opg2jwaHce\nbd95eycqQHDx33Ub88vfU8WJx5YGcGVOuIpFq+vFcjHgHpE0Ue2D/V5dSVzkF4F6\n/mK77bbIz1zy17C0BlaVg8SEUkRgKC5QKf7sB2jhAoGAA6D437ANcRezrI29GPVI\nXvNfXibi1oGamWyi/zeOIS5/YjIWP7HZBzeO6TYcn7b6Z6zeVoI4SVQ+v42ac5D9\n/QmXk5LwyxadRGGP3ByoRA1JIfsfksAinmUwgGfXFK7ni5BVyJwlgyuidhvc7Xrh\n2zYiQCoOD809mMLz6H5JN50=\n-----END PRIVATE KEY-----\n",
+  "client_email": "portaria-residence@solar-nimbus-477516-b0.iam.gserviceaccount.com",
+  "client_id": "101107157238647153159",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/portaria-residence%40solar-nimbus-477516-b0.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,10 @@
+:root { --azul_residence : #2636b7;}
+
+body{
+    margin: 0;
+    background-color: #ebebeb;
+}
+
+.maiuscula{
+    text-transform: uppercase;
+}
